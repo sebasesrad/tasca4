@@ -1,0 +1,39 @@
+site_name: El Fediverso
+site_url: https://tu-usuario.github.io/tu-repositorio/  
+
+theme:
+  name: 'material'  
+  palette:
+    # Modos claro y oscuro
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo claro
+  features:
+    - navigation.sections  # Paneles de navegación laterales 
+    - content.code.copy    # Botón de copia en los fragmentos de código
+
+plugins:
+  - search      
+  - pdf-export  
+
+markdown_extensions:
+  - admonition          
+  - pymdownx.details    
+  - pymdownx.highlight:
+      linenums: true    
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid 
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
